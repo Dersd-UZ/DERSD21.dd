@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>History of Mobile Phones</title>
+  <style>
+    /* 1-topshiriq: Veb sahifa foni */
+    body {
+      background-color: #B8E3E9;
+      margin: 20px;
+    }
+
+    /* 1-topshiriq: <h2> sarlavha */
+    h2 {
+      text-align: center;
+      color: #FF5C00;
+      font-family: Tahoma, sans-serif;
+    }
+
+    /* 2-topshiriq: Qolgan matnlar uchun umumiy shrift va o'lcham */
+    p, ol, li, a {
+      font-family: Verdana, sans-serif;
+      font-size: 20px;
+    }
+
+    /* 2-topshiriq (b): 1-abzas */
+    .abzas-1 {
+      text-align: left;
+      color: red;
+    }
+
+    /* 2-topshiriq (c): 2-abzas */
+    .abzas-2 {
+      text-align: right;
+      color: #FF00FF;
+    }
+
+    /* 2-topshiriq (d): 3-abzas */
+    .abzas-3 {
+      text-align: justify;
+      color: blue;
+    }
+
+    /* 3-topshiriq: Rasmlar joylashuvi va o'lchamlari */
+    .img-right {
+      float: right;
+      width: 125px;
+      height: 125px;
+      margin-left: 12px;
+    }
+
+    .img-left {
+      float: left;
+      width: 200px;
+      height: 125px;
+      margin-right: 12px;
+    }
+
+    /* Float ta'sirini keyingi bloklarga o'tkazmaslik uchun */
+    .clearfix::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+
+    /* 4-topshiriq: Kursiv matn */
+    .italic-title {
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>History of Mobile Phones</h2>
+
+  <!-- 1-abzas + 3-topshiriq (a) rasm -->
+  <div class="clearfix">
+    <img src="images/martin.png" alt="Martin Cooper" class="img-right">
+    <p class="abzas-1">
+      1-abzas matni: Mobil telefonlar tarixi XX asr o'rtalarida boshlangan bo'lib, ilk simsiz aloqa qurilmalari keyinchalik zamonaviy mobil aloqa tizimlariga asos soldi.
+    </p>
+  </div>
+
+  <!-- 2-abzas + 3-topshiriq (b) rasm -->
+  <div class="clearfix">
+    <img src="images/nokia.png" alt="Nokia phone" class="img-left">
+    <p class="abzas-2">
+      2-abzas matni: 1990-2000-yillarda mobil telefonlar keng ommalashdi, ixcham ko'rinishga keldi va matnli xabarlar hamda qo'shimcha funksiyalar bilan boyitildi.
+    </p>
+  </div>
+
+  <!-- 3-abzas + 3-topshiriq (c) rasm -->
+  <div class="clearfix">
+    <img src="images/iphone.jpg" alt="iPhone" class="img-right">
+    <p class="abzas-3">
+      3-abzas matni: Smartfonlar paydo bo'lishi bilan mobil qurilmalar cho'ntak kompyuteriga aylanib, internet, kamera, ilovalar va sun'iy intellekt imkoniyatlarini birlashtirdi.
+    </p>
+  </div>
+
+  <!-- 4- va 5-topshiriqlar: Ro'yxat ichiga sayt havolalari qo'shilgan -->
+  <p class="italic-title">About mobile phones:</p>
+  <ol>
+    <li>Read more about <a href="https://en.wikipedia.org/wiki/Mobile_phone" target="_blank">old mobile phones</a></li>
+    <li>Read more about <a href="https://en.wikipedia.org/wiki/Samsung" target="_blank">Samsung phones</a></li>
+    <li>Read more about <a href="https://en.wikipedia.org/wiki/Apple_Inc." target="_blank">Apple phones</a></li>
+  </ol>
+
+</body>
+</html>
